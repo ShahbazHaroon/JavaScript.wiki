@@ -1,9 +1,10 @@
 <strong>#1: Print numbers from 1 to 10</strong>
 <br>
-<code>
+
+<code>```
 for(var i = 1; i <= 10; i++) {
     console.log(i);
-}
+}```
 </code>
 
 <strong>#2: Print the odd numbers less than 100</strong>
