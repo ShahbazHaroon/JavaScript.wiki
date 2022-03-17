@@ -195,7 +195,8 @@ console.log(ar2);
 
 ```
 
-#13: Find the maximum number in an array of numbers
+
+<strong>#13: Find the maximum number in an array of numbers</strong>
 <br>
 ```javascript
 
