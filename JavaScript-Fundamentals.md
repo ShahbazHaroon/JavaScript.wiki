@@ -54,10 +54,10 @@ const phone = null;
 ```
 
 <strong>Functions</strong>
-// Function declaration
 <br>
 ```javascript
 
+// Function declaration
 function printHelloWorld() {
 console.log("Hello World");
 }
