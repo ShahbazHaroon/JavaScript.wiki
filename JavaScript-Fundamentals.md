@@ -106,13 +106,13 @@ console.log("SUM : ", sum);
 const substract = a - b;
 console.log("Subtract : ", substract);
 
-// Multiplification
+// Multiplication
 const multiply = a * b;
 console.log("Multiply : ", multiply);
 
-// Devision
+// Division
 const divide = a / b;
-console.log("Divide : ", devide);
+console.log("Divide : ", divide);
 
 // Modulus (Remainder)
 const modulo = a % b;
