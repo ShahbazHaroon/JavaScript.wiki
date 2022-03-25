@@ -5,50 +5,30 @@ console.log("Hello World!");
 console.log(`${varName} ${varName} - ${varName}`);
 
 ```
-
-<strong>Strings</strong>
+<strong>Data Types</strong>
 <br>
 ```javascript
 
+//Strings
 const firstName = '';
 const lastName = '';
 const fullName = firstName + " " + lastName;
 console.log();
 
-```
-
-<strong>Numbers</strong>
-<br>
-```javascript
-
+//Numbers
 let number1 = 25;
 let number2 = 50;
 console.log();
 
-```
-
-<strong>Boolean</strong>
-<br>
-```javascript
-
+//Boolean
 const isMarried = false;
 const isActive = true;
 const hasApartment = true;
 
-```
-
-<strong>Undefined</strong>
-<br>
-```javascript
-
+//Undefined
 const birthday;
 
-```
-
-<strong>Null</strong>
-<br>
-```javascript
-
+//Null
 const phone = null;
 
 ```
